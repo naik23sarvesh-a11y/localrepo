@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sarvesh | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="nav-container">
+            <a href="#" class="logo">Sarvesh<span>.</span></a>
+            
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-controls">
+                <button id="theme-toggle" aria-label="Toggle Dark/Light Mode">
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <div class="hamburger" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero-content">
+                <p class="greeting">Hi, I'm</p>
+                <h1 class="name">Sarvesh</h1>
+                <h2 class="role">Computer Science, Business Intelligence, & Full-Stack Development</h2>
+                <p class="bio">Bridging the gap between software and hardware. I build scalable applications, extract actionable data insights, and develop interactive IoT systems.</p>
+                <a href="#projects" class="btn btn-primary">View Work</a>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <p>I am a third-year Computer Science & Business Intelligence student with a passion for building robust, data-driven applications. I thrive on solving complex problems, whether it's optimizing a database schema, designing an intuitive user interface, or programming microcontrollers.</p>
+                    <p>My unique academic blend allows me to not only build the technology but also understand the data that drives business decisions. I have strong hands-on experience bridging software with physical hardware, bringing a holistic approach to my engineering projects.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="skills">
+            <div class="container">
+                <h2 class="section-title">Technical Skills</h2>
+                
+                <div class="skeleton-wrapper" id="skills-skeleton">
+                    <div class="skeleton-box skeleton-pulse"></div>
+                    <div class="skeleton-box skeleton-pulse"></div>
+                    <div class="skeleton-box skeleton-pulse"></div>
+                </div>
+
+                <div class="skills-grid hidden" id="skills-content">
+                    <div class="skill-category">
+                        <h3>Web & DB</h3>
+                        <div class="badges">
+                            <span class="badge">PHP</span>
+                            <span class="badge">MySQL</span>
+                            <span class="badge">XAMPP</span>
+                            <span class="badge">HTML5</span>
+                            <span class="badge">CSS3</span>
+                            <span class="badge">JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Analytics</h3>
+                        <div class="badges">
+                            <span class="badge">Power BI</span>
+                            <span class="badge">Business Intelligence</span>
+                            <span class="badge">Data Modeling</span>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h3>Hardware/IoT</h3>
+                        <div class="badges">
+                            <span class="badge">Arduino</span>
+                            <span class="badge">Raspberry Pi</span>
+                            <span class="badge">NodeMCU</span>
+                            <span class="badge">Sensor Integration</span>
+                            <span class="badge">3D Prototyping</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title">Featured Projects</h2>
+
+                <div class="skeleton-wrapper project-skeletons" id="projects-skeleton">
+                    <div class="skeleton-card skeleton-pulse"></div>
+                    <div class="skeleton-card skeleton-pulse"></div>
+                    <div class="skeleton-card skeleton-pulse"></div>
+                </div>
+
+                <div class="projects-grid hidden" id="projects-content">
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>ShopAce</h3>
+                            <p class="project-desc">An Inventory and Order Management System optimized for LAN-based environments. Features complex database tracking, real-time inventory updates, and a structured architectural design for seamless local network operation.</p>
+                            <div class="tech-stack">
+                                <span class="badge outline">PHP</span>
+                                <span class="badge outline">MySQL</span>
+                                <span class="badge outline">XAMPP</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>Business Intelligence Dashboard</h3>
+                            <p class="project-desc">Interactive dashboard presenting complex datasets into digestible visual metrics. Engineered for strategic decision-making by tracking KPIs and operational metrics.</p>
+                            <div class="tech-stack">
+                                <span class="badge outline">Power BI</span>
+                                <span class="badge outline">Data Analytics</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="project-card">
+                        <div class="project-content">
+                            <h3>Environmental IoT Automation</h3>
+                            <p class="project-desc">Hardware automation project utilizing microcontrollers to collect, process, and transmit data. Implements sensor integration to monitor real-time environmental metrics.</p>
+                            <div class="tech-stack">
+                                <span class="badge outline">Arduino</span>
+                                <span class="badge outline">NodeMCU</span>
+                                <span class="badge outline">DHT Sensors</span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3>Let's Connect</h3>
+                        <p>Currently open for new opportunities and collaborations. Feel free to reach out!</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link">GitHub</a>
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="mailto:hello@example.com" class="social-link">Email</a>
+                        </div>
+                    </div>
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" required placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="5" required placeholder="Your message..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="year"></span> Sarvesh. Built from scratch.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
